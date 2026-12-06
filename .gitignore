@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.log
+npm-debug.log*
+
+# 환경 변수 (예시 파일만 커밋)
+.env
+.env.*
+!.env.example
+
+.DS_Store
